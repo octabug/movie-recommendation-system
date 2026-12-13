@@ -43,6 +43,14 @@ TF-IDF (Term Frequency–Inverse Document Frequency) converts this text into num
 
 Cosine similarity is then used to identify movies with similar content.
 
+## Results
+
+### Collaborative Filtering
+![Collaborative Recommendations](screenshots/collaborative-recommendations.png)
+
+### Hybrid Recommendations
+![Hybrid Recommendations](screenshots/hybrid-recommendations.png)
+
 ### 2. Collaborative Filtering
 
 A user-movie rating matrix is created using the ratings dataset.
