@@ -73,11 +73,15 @@ The resulting scores are used to rank recommended movies.
 movie-recommendation-system/
 │
 ├── Movie_Recommendation_System.ipynb
+├── README.md
 ├── movies.csv
 ├── ratings.csv
 ├── tags.csv
 ├── requirements.txt
-└── README.md
+│
+└── screenshots/
+    ├── collaborative-recommendations.png
+    └── hybrid-recommendations.png
 ```
 
 ## How to Run
